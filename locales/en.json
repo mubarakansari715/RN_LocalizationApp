@@ -1,0 +1,17 @@
+{
+  "language": {
+    "select": "Select your language",
+    "selected": "Selected: English",
+    "noSelection": "No language selected",
+    "cancel": "Cancel"
+  },
+  "education": {
+    "title": "Education",
+    "description": "Education is the key to personal growth and social progress. It empowers individuals with knowledge, skills, and confidence to face life's challenges. A well-educated society can solve problems, create opportunities, and build a better future for all."
+  },
+  "common": {
+    "english": "English",
+    "hindi": "Hindi",
+    "arabic": "Arabic"
+  }
+}
